@@ -1,8 +1,13 @@
+<!-- markdownlint-disable MD028 -->
+
 # Guides
 
 ## Setting up ban functions
 
 ### Roles
+
+> [!NOTE]
+> Unfinished
 
 > [!IMPORTANT]
 > *Required Variables that doesn't use defaults:*
