@@ -4,10 +4,10 @@
 
 ## Setting up ban functions
 
-### Roles
-
 > [!NOTE]
 > Unfinished
+
+### Roles
 
 > [!IMPORTANT]
 > *Required Variables that doesn't use defaults:*
