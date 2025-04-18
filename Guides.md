@@ -6,8 +6,11 @@
 
 > [!IMPORTANT]
 > *Required Variables that doesn't use defaults:*
+>
 > `LOG_CHANNEL`
+>
 > All Owner and Moderator related roles.
+>
 > Some other variables are taught on how to be configured here.
 
 The bot uses two roles, one for banned users,
