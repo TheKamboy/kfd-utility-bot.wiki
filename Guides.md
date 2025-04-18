@@ -4,6 +4,9 @@
 
 ### Roles
 
+> [!IMPORTANT] Required Variables that doesn't use defaults
+> test
+
 The bot uses two roles, one for banned users,
 and one for users who submitted a ban appeal.
 
