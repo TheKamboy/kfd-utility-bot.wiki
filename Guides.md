@@ -1,12 +1,14 @@
-= Guides
+# Guides
 
-== Setting up ban functions
+## Setting up ban functions
 
-=== Roles
+### Roles
 
 > [!IMPORTANT]
-> Required Variables that doesn't use defaults:
-> test
+> *Required Variables that doesn't use defaults:*
+> `LOG_CHANNEL`
+> All Owner and Moderator related roles.
+> Some other variables are taught on how to be configured here.
 
 The bot uses two roles, one for banned users,
 and one for users who submitted a ban appeal.
@@ -20,7 +22,7 @@ Once you have the Role IDs,
 replace the default IDs in the `BANNED_ROLE` and `SUBMIT_BAN_APPEAL_ROLE` variables
 with the ones from the Roles you made.
 
-=== Channel Setup
+### Channel Setup
 
 In your server, set up a category called "banned", or something like that.
 Then, add a channel called "info" or "banned-info".
