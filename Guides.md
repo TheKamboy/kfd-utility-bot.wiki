@@ -4,19 +4,19 @@
 
 ## Setting up ban functions
 
+<!--
 > [!NOTE]
 > Unfinished
+-->
 
 ### Roles
 
 > [!IMPORTANT]
-> *Required Variables that doesn't use defaults:*
+> *Variables that need to be configured before continuing:*
 >
 > `LOG_CHANNEL`
 >
 > All Owner and Moderator related roles.
->
-> Some other variables are taught on how to be configured here.
 
 The bot uses two roles, one for banned users,
 and one for users who submitted a ban appeal.
@@ -33,8 +33,12 @@ with the ones from the Roles you made.
 ### Channel Setup
 
 In your server, set up a category called "banned", or something like that.
+Set the permissions to where only the banned users (and mod roles of your choosing)
+are able to view, while the others can't. Also, make sure banned users can't chat.
+
 Then, add a channel called "info" or "banned-info".
-Optionally, you can also have a channel where banned people can chat, if you want.
+Optionally, you can also have a channel where banned people can chat
+(if you set the roles to chat in the channel), if you want.
 
 Here's the setup my server uses:
 
@@ -43,3 +47,5 @@ Here's the setup my server uses:
 In the **Info Channel**, put a message similar to the one in the screenshot:
 
 ![banned info message](./assets/guides/ban/banned-info-msg.png)
+
+You now should be all set!
